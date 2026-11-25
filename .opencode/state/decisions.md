@@ -25,8 +25,8 @@ baseline or approve unresolved product/technical choices.
   subsequent push; this initial push authorization is not continuing permission.
 - Builds/tests are not mandatory for this initial behavior-preserving baseline
   commit; that exception does not waive validation for later work units.
-- Global configuration changes, dependency installs, application service startup
-  and WU-02 remain unapproved.
+- Global configuration changes, dependency installs/downloads and application
+  service startup remain unapproved. WU-02 assessment approval is recorded below.
 - **Third-party notices approved:** expand the reviewed 86-file baseline by
   adding only the upstream Bootstrap and bundled Popper MIT notices. Final
   approved inventory: 88 paths in `work-units.md`. Existing application files,
@@ -44,6 +44,43 @@ baseline or approve unresolved product/technical choices.
   violate the preservation requirement. Preserve all 409 originals unchanged.
   Do not disable, suppress or weaken future whitespace validation. This exception
   applies only to this one finding in the initial 88-file baseline publication.
+
+## WU-02 — approved assessment, not architectural adoption
+
+- Product Owner explicitly approved the reproducible foundation assessment and
+  exactly six operational paths: foundation-assessment.md, status.md, work-units.md,
+  work-log.md, risks.md and this file under `.opencode/state/`.
+- Allow fresh hashes, isolated local-cache-only restore/build/unit execution,
+  official documentation/metadata research and reconciliation of published state.
+  No source/test/project/config edits, new package downloads, application/database
+  startup, migrations, deployments, persistent infrastructure or adopted decisions.
+- Offline auditing may be disabled only for the temporary restore subprocess;
+  network package/advisory access must be impossible. Record the audit limitation;
+  no persistent audit/security setting change is authorized.
+- After documentation/preservation checks pass, local commit authorized:
+  `docs: record reproducible foundation assessment`. No push authorization.
+- WU-01 accepted as successfully published; do not repeat it. WU-03 not approved.
+
+## New findings / proposals requiring later approval
+
+- SDK/runtime servicing: installed 10.0.111/10.0.11 are not the newest .NET10
+  metadata releases observed; retain pin until an approved servicing decision.
+- MediatR: researched v13 RPL1.5/vendor-license route versus older v12.5 Apache2;
+  commercial/reciprocal obligations, maintenance and offline provisioning require
+  owner review. No version, purchase, license exception or substitute approved.
+- Hangfire PostgreSQL adapter: independently maintained LGPLv3 component; a broad
+  Npgsql lower bound does not prove compatibility with EF/Npgsql10. Review exact
+  matrix, schema preparation and dashboard authorization before any startup.
+- Scalar: researched 3.2.1 net10/net11 metadata. Current docs use local JS but
+  default CDN fonts and describe an Agent feature. A future offline-safe setup
+  must avoid external dependencies; package/exposure policy remains unapproved.
+- Hosting options: co-host UI/API preserving REST, or retain separate processes
+  with explicit authenticated API flow and proxy/origin/cookie/CSRF design.
+- Module options: module-first ownership in a lean project set versus separate
+  projects only where justified. Neither option has been selected.
+- Next implementation candidate: minimal approved host/API composition plus
+  logging, API-reference and configuration contracts; first obtain explicit
+  decisions and scoped implementation approval. See foundation-assessment.md.
 
 ## Open: specification tensions
 

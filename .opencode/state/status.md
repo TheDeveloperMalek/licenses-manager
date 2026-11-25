@@ -6,23 +6,30 @@
 - Original specifications: `CLAUDE.md`, `plan.md`, `architecture.md`, and
   `design.md` remain permanently read-only. These notes do not replace them.
 - Existing solution: five `net10.0` source projects and one unit-test project.
-- SDK pinned to 10.0.111 with roll-forward disabled; onboarding found it installed.
+- SDK pinned to 10.0.111 with roll-forward disabled; WU-02 verified it installed.
 - API/Web contain scaffolding; Domain/Application/Infrastructure have no business
   code. The only unit test is a runner placeholder, not business coverage.
-- Existing build outputs are not evidence of current-source build success.
+- WU-02 fresh local-cache-only restore and Debug/Release builds Passed in a
+  network-isolated, read-only-checkout sandbox. Each configuration discovered and
+  passed one placeholder test; no business/infrastructure correctness is implied.
+- Old ignored bin/obj remain untouched and stale. Fresh Web graph has no API
+  reference; all six graphs match current source. See `foundation-assessment.md`.
+- Readiness: local scaffold reproducibility Passed; full Phase 0 Blocked on
+  missing platform capabilities and unapproved prerequisite decisions.
 
 ## Workflow
 
-- WU-01 completed: local Git on `main`, ignore safeguards, explicit specification
-  loading, and five concise durable operational state files; verification passed.
-- Initial staging/commit, the named GitHub origin, and initial main push were
-  subsequently approved subject to successful pre-publication verification.
+- WU-01 completed, published and accepted by Product Owner. Published initial
+  commit: `98c0a5d127635bd382f3604b8da1072aa8124442`, 88 files on main.
 - The third-party license-text gap was resolved with explicitly approved,
   additive upstream Bootstrap 5.3.3 and Popper 2.11.8 MIT notices.
-- WU-02 is not approved.
-- No application/specification edits, dependency installs, application service
-  startup, global configuration changes, or architecture decisions are permitted
-  in WU-01.
+- WU-02 COMPLETED: isolated local-cache-only assessment, official-source research
+  and exactly six operational documentation paths. Preservation, documentation,
+  staged-inventory, credential exclusion and whitespace checks Passed. Authorized
+  local documentation commit is the completion checkpoint; consult Git for its hash.
+- No source/project/specification/config changes, dependency downloads/upgrades,
+  application/database services, migrations, architecture adoption or push allowed.
+- WU-03 is NOT APPROVED and must not begin.
 - See `work-units.md` and `work-log.md` for completion and verification status.
 
 ## Asset handling
@@ -38,13 +45,13 @@
 
 ## Next action
 
-Pre-commit checkpoint: Product Owner approved the one-time exception for the
-existing `NavMenu.razor:30` final blank line. Preserve all 409 originals unchanged;
-future whitespace validation is not weakened. Approved publication inventory:
-88 files, including two required third-party notices.
-Origin: `https://github.com/TheDeveloperMalek/licenses-manager.git`.
-Initial commit/push are authorized after remaining checks; verify Git history,
-remote main and upstream tracking for the actual publication result.
-Future approved work units use automatic Conventional Commits after required
-validation; every subsequent push requires explicit approval.
-Builds/tests were not run. WU-02 remains unapproved/unstarted.
+Report the documentation-only WU-02 outcome and await separate approval. Do not
+push or start WU-03. Proposed next implementation
+slice: approved hosting/contracts and minimal API foundation (logging/reference/
+configuration); topology, dependency licensing and exact versions must be approved
+before implementation. No choice has been adopted in this assessment.
+
+Online advisory auditing, startup, Windows and infrastructure verification were
+Not Run. SDK emitted an unresolved workload-verification diagnostic; builds had
+zero compiler warnings/errors. Newer .NET10 servicing exists but no upgrade made.
+The original whitespace exception remains historical; no new finding is waived.
